@@ -13,7 +13,7 @@ that without patching Plane or rebuilding its image: it is a small Django
 app that you mount into Plane's backend containers and add to
 `INSTALLED_APPS`.
 
-> **Status:** tested against Plane CE **v1.4.2** only (see
+> **Status:** tested against Plane CE **v1.4.2** and **v1.5.3** (see
 > [Compatibility](#compatibility)).
 
 ## What it does
@@ -89,7 +89,7 @@ no exception text, which can carry row values.
 
    ```yaml
    x-backend: &backend
-     image: makeplane/plane-backend:v1.4.2
+     image: makeplane/plane-backend:v1.5.3
      environment:
        DJANGO_SETTINGS_MODULE: plane.settings.local_autojoin
        PLANE_AUTOJOIN_WORKSPACE_SLUG: acme
@@ -212,7 +212,7 @@ IdP's own access rules decide who ends up in the workspace.
 
 | plane-autojoin | Plane CE (backend image) | Python | Django |
 | --- | --- | --- | --- |
-| 0.1.x | v1.4.2 | 3.12 | 5.2 |
+| 0.1.x | v1.4.2, v1.5.3 | 3.12 | 5.2 |
 
 It reads and writes Plane's `User`, `Profile`, `Workspace` and
 `WorkspaceMember` models and calls `plane.utils.cache.invalidate_cache_directly`
