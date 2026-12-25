@@ -6,7 +6,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Miriel" }]
-# Plane v1.4.2's backend image runs Python 3.12.
+# Plane v1.5.3's backend image runs Python 3.12 (3.12.12).
 requires-python = ">=3.12"
 # None at run time: Django and Plane come from Plane's backend image.
 dependencies = []
@@ -23,9 +23,9 @@ Issues = "https://github.com/miriel-ai/plane-autojoin/issues"
 
 [dependency-groups]
 dev = [
-    # Plane v1.4.2 ships 5.2.15 (apps/api/requirements/base.txt); we pin the
-    # latest 5.2.x patch for its security fixes (Dependabot alerts #1-#5).
-    "django==5.2.19",
+    # Plane v1.5.3 ships 5.2.20 (apps/api/pyproject.toml); keep pinned to the
+    # tested Plane release's Django (or a newer 5.2.x patch for security fixes).
+    "django==5.2.20",
     "pytest>=8",
     "pytest-django>=4.9",
     "ruff>=0.14",

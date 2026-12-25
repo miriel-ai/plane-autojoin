@@ -29,7 +29,7 @@ services:
   backend:
     # Keep in step with the "Tested with" list in README.md. Tag plus index
     # digest, so a re-pushed tag cannot change what is tested.
-    image: makeplane/plane-backend:v1.4.2@sha256:90032ce088708889b60c00d491897916f4deb882facda27db59fd10fb68729ef
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     environment:
       DJANGO_SETTINGS_MODULE: plane.settings.autojoin_it
       SECRET_KEY: integration-tests-only-not-a-secret-0123456789abcdefghijklmnop
